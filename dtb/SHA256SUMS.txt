@@ -1,0 +1,2 @@
+d09bdbfbf582f82cb670569a43a1610432207d2b9f05cff90eb2b2f3f5df8670  stock/rk3326-g350-linux.dtb
+b3ace7f5e11f284113d50e48b0b98c24cce2225a7eed8b153df38480a2cddbf1  patched-peripheral/rk3326-g350-linux.dtb
